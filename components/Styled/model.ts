@@ -62,6 +62,7 @@ export interface IThemeFontColors {
 }
 
 export interface IThemeBackgroundColors {
+	primary1low?: string;
 	primary1: string;
 	primary2: string;
 	primary3: string;
@@ -216,6 +217,8 @@ export interface IThemeReportColors {
 }
 
 export interface IStyledTheme {
+	brand?: 'moosend' | 'sitecore-send';
+	mode?: 'light' | 'dark';
 	fontColors: IThemeFontColors;
 	backgroundColors: IThemeBackgroundColors;
 	borderColors: IThemeBorderColors;
