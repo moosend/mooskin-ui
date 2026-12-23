@@ -12,6 +12,7 @@
 	},
 	"scripts": {
 		"prepare": "webpack --config webpack.config.prod.js --mode production",
+		"build:local": "yarn prepare && node scripts/build-local.cjs",
 		"build:playground": "webpack --config webpack.config.dev.js --mode development",
 		"test": "jest --silent --config=jest.config.json",
 		"test:u": "jest -u --silent --config=jest.config.json",
