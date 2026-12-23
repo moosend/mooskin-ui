@@ -38,7 +38,7 @@ export const StyledSwitchHandle = styled(Box)<ISwitchHandleComponentProps>`
 	left: 4px;
 	height: 19px;
 	width: 19px;
-	background-color: ${(props) => props.palette?.backgroundColors.white || variables.backgroundColors.white};
+	background-color: ${(props) => props.palette?.fontColors.white || variables.fontColors.white};
 	transition: transform 0.15s;
 	border-radius: 50%;
 	z-index: 1;
