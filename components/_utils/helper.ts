@@ -51,6 +51,13 @@ export const getBoxProps = (componentProps: any) => {
 };
 
 export const getOverridesForPicker = (theme: IStyledTheme, defaults: IStyledTheme) => ({
+	...(theme.mode === 'dark' && {
+		palette: {
+			mode: theme.mode,
+			primary: { main: theme.fontColors.primary1 },
+			background: { paper: theme.backgroundColors.white },
+		},
+	}),
 	components: {
 		MuiPickersToolbar: {
 			styleOverrides: {
@@ -143,7 +150,7 @@ export const getOverridesForPicker = (theme: IStyledTheme, defaults: IStyledThem
 		MuiButton: {
 			styleOverrides: {
 				root: {
-					color: theme.backgroundColors.primary1 || defaults.backgroundColors.primary1,
+					color: theme.fontColors.primary1 || defaults.fontColors.primary1,
 				},
 			},
 		},

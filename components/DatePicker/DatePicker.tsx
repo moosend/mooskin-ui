@@ -37,7 +37,7 @@ export const DatePicker: React.FC<IDatePickerComponentProps | IDatePickerKeyboar
 				onKeyDown={(e) => e.preventDefault()}
 				sx={{
 					'& .MuiInputBase-input.MuiOutlinedInput-input': {
-						backgroundColor: '#ffffff',
+						backgroundColor: props.palette?.mode === 'dark' ? props.palette.backgroundColors.white : '#ffffff',
 						paddingTop: '6px',
 						paddingBottom: '6px',
 						fontSize: '14px',

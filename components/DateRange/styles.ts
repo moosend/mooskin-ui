@@ -58,8 +58,13 @@ export const StyledDateRange = styled(Box)<IBoxComponentProps>`
 	.rdrStaticRange,
 	.rdrInputRangeInput,
 	.rdrDateDisplayItem,
-	.rdrCalendarWrapper {
+	.rdrCalendarWrapper,
+	select option {
 		background-color: ${(props) => props.palette?.backgroundColors.white || variables.backgroundColors.white} !important;
+	}
+	.rdrStaticRange:hover .rdrStaticRangeLabel,
+	.rdrStaticRange:focus .rdrStaticRangeLabel {
+		background-color: ${(props) => props.palette?.backgroundColors.gray100 || variables.backgroundColors.gray100};
 	}
 `;
 

@@ -1,6 +1,7 @@
 node_modules/
 .vscode/
 .idea/
+.vs/
 coverage/
 npm-debug.log
 yarn-error.log
@@ -11,4 +12,3 @@ playground-dist/
 .DS_Store
 build-storybook.log
 storybook-static/
-
