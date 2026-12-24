@@ -231,3 +231,8 @@ export interface IMooskinContext {
 	setLocale?: (locale: ISupportedLanguage) => void;
 	palette?: IStyledTheme;
 }
+
+export interface ProviderProps {
+	value?: Pick<IMooskinContext, 'palette'>;
+	darkMode?: boolean;
+}

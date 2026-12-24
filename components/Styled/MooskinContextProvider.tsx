@@ -1,12 +1,12 @@
 import * as React from 'react';
 import { enUS } from 'date-fns/locale';
 
-import { createDarkPalette } from './darkPalette';
 import variables from '../_utils/globals/variables';
-import type { ISupportedLanguage } from '../_utils/globals/locales';
 import { LocaleBySupportedLanguage } from '../_utils/globals/locales';
+import { createDarkPalette } from './darkPalette';
 
-import type { IMooskinContext } from './model';
+import type { ISupportedLanguage } from '../_utils/globals/locales';
+import type { IMooskinContext, ProviderProps } from './model';
 
 export const useMooskinContext = () => React.useContext(MooskinContext);
 
@@ -15,11 +15,6 @@ export const MooskinContext = React.createContext<IMooskinContext>({
 	locale: enUS,
 	setLocale: (_: ISupportedLanguage) => {},
 });
-
-interface ProviderProps {
-	value?: Pick<IMooskinContext, 'palette'>;
-	darkMode?: boolean;
-}
 
 export const MooskinContextProvider: React.FC<React.PropsWithChildren<ProviderProps>> = ({ children, value, darkMode = false }) => {
 	const brand = value?.palette ?? variables;
